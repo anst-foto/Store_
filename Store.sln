@@ -5,6 +5,8 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "others", "others", "{C5A68821-639A-45A7-868B-B54160CEACA3}"
 	ProjectSection(SolutionItems) = preProject
 		.gitignore = .gitignore
+		.gitattributes = .gitattributes
+		.editorconfig = .editorconfig
 	EndProjectSection
 EndProject
 Global
