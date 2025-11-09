@@ -7,7 +7,7 @@ namespace Store.DB;
 
 public class DataBaseContextFactory : IDesignTimeDbContextFactory<DataBaseContext>
 {
-    public DataBaseContext CreateDbContext(string[] args)
+    public static string GetConnectionString()
     {
         var connectionString = new ConfigurationBuilder()
             .SetBasePath(Directory.GetCurrentDirectory())
@@ -15,12 +15,14 @@ public class DataBaseContextFactory : IDesignTimeDbContextFactory<DataBaseContex
             .Build()
             .GetConnectionString("DefaultConnection");
 
-        if (string.IsNullOrEmpty(connectionString))
-            throw new EmptyConnectionStringException();
+        return connectionString ?? throw new EmptyConnectionStringException();
+    }
+    public DataBaseContext CreateDbContext(string[] args)
+    {
+        var connectionString = GetConnectionString();
 
         var optionsBuilder = new DbContextOptionsBuilder<DataBaseContext>()
-            .UseLazyLoadingProxies()
-            .UseNpgsql();
+            .UseNpgsql(connectionString);
         return new DataBaseContext(optionsBuilder.Options);
     }
 }
