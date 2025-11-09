@@ -7,7 +7,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "others", "others", "{C5A688
 		.gitignore = .gitignore
 		.gitattributes = .gitattributes
 		.editorconfig = .editorconfig
+		compose.yaml = compose.yaml
 	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Store.DB.Test", "Store.DB.Test\Store.DB.Test.csproj", "{0D7D5F7B-8489-4513-91A7-DDB52F2BBF47}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -19,5 +22,9 @@ Global
 		{BA053064-194D-4F6C-B91B-1186DB572120}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BA053064-194D-4F6C-B91B-1186DB572120}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{BA053064-194D-4F6C-B91B-1186DB572120}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D7D5F7B-8489-4513-91A7-DDB52F2BBF47}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D7D5F7B-8489-4513-91A7-DDB52F2BBF47}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D7D5F7B-8489-4513-91A7-DDB52F2BBF47}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D7D5F7B-8489-4513-91A7-DDB52F2BBF47}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
